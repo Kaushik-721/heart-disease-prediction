@@ -51,6 +51,9 @@ The dataset contains patient health parameters such as:
 * &nbsp;Resting ECG results  
 * &nbsp;ST Slope  
 
+### 🔗 Live Demo
+Try the Heart Disease Prediction app here: [Open App](https://heart-disease-prediction-flludwd8viufftaunb97xn.streamlit.app/)
+
 
 
 
